@@ -1,0 +1,8 @@
+# Local Pi runtime state
+.atl/
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+design/**/handoffs.json

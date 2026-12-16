@@ -1,0 +1,27 @@
+{
+  "title": "HEAVY LOGIC — sitio de empresa",
+  "brief": "Landing page en español para una empresa de desarrollo de software que ofrece páginas web para negocios y aplicaciones a medida. Audiencia: negocios que necesitan comunicar mejor o resolver procesos con software. Conversión: iniciar una conversación sobre un proyecto. Dirección visual inspirada en el escudo de circuitos y la paleta sobria de los activos locales; sin inventar clientes, métricas ni casos de éxito.",
+  "artboards": [
+    {
+      "file": "01-circuit-studio.html",
+      "title": "Circuit Studio",
+      "tradeoff": "Identidad oscura y técnica con el escudo como ancla; transmite carácter, aunque puede sentirse menos cercana para negocios tradicionales.",
+      "width": 1440,
+      "height": 1100
+    },
+    {
+      "file": "02-negocio-primero.html",
+      "title": "Negocio primero",
+      "tradeoff": "Explica el valor comercial con una ilustración conceptual y estructura familiar; más accesible, con menos personalidad editorial.",
+      "width": 1440,
+      "height": 1100
+    },
+    {
+      "file": "03-mapa-de-sistemas.html",
+      "title": "Mapa de sistemas",
+      "tradeoff": "Composición editorial y secuencial que hace visibles los pasos; se diferencia de una plantilla común, pero es menos visualmente demostrativa.",
+      "width": 1440,
+      "height": 1100
+    }
+  ]
+}
